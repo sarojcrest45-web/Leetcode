@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0520-detect-capital](https://github.com/bakugo-45/Leetcode/tree/master/0520-detect-capital) |
 | [0649-dota2-senate](https://github.com/bakugo-45/Leetcode/tree/master/0649-dota2-senate) |
 | [0657-robot-return-to-origin](https://github.com/bakugo-45/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0856-score-of-parentheses](https://github.com/bakugo-45/Leetcode/tree/master/0856-score-of-parentheses) |
